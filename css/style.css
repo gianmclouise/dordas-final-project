@@ -1,0 +1,52 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0E1A40;
+  color: #2C2C2C;
+  font-family: Georgia, serif;
+  background-image: url('../images/ravenclaw-nightsky.png');
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top center;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.porcelain-box {
+  background-color: #FAF7F0;
+  background-image: url('/images/ravenclaw-porcelain.png');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.parchment-box {
+  background-color: #FAF7F0;
+  background-image: url('/images/ravenclaw-marble.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.gold-border {
+  border-color: #C59B27;
+  border-image-source: url('/images/ravenclaw-gold.png');
+  border-image-slice: 30;
+  border-image-repeat: round;
+}
+
+.gold-text {
+  color: #9A7414;
+}
+
+.royal-bg {
+  background-color: #0E1A40;
+}
+
+.royal-text {
+  color: #0E1A40;
+}
